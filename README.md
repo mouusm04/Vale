@@ -7,4 +7,4 @@ It is a good reminder that the rules for great writing can't all be automated, a
 Credits to,
 * [Joseph of Vale fame](https://github.com/jdkato)
 * [Microsoft style guide](https://learn.microsoft.com/en-us/style-guide/welcome/)
-* [Kore.ai doc team](https://docs.kore.ai/)
+
